@@ -10,7 +10,7 @@ Each folder is self-contained: it holds its own data, scripts (where applicable)
 
 | Project | Preview |
 |---|---|
-| **Bitcoin Price Analysis** | ![BTC Overview](BTC_analysis/Images/Dark_mode.PNG) |
+| **Bitcoin Price Analysis** | ![BTC Overview](BTC_analysis/Images/Light_mode.PNG) |
 | **World GDP Analysis** | ![GDP Overview](GDP_analysis/Images/Dashboard_Overview.PNG) |
 | **Job Market Analysis** | ![Job Market Overview](Job_analysis/Images/Dashboard/dashboard_1.PNG) |
 | **US Mortality Analysis** | ![Mortality Overview](US_mortality_analysis/Images/Overview.PNG) |
