@@ -5,7 +5,7 @@ An end-to-end data analytics project that transforms raw Bitcoin (BTC-USD) price
 ## Dashboard Preview
 
 ### Overview  
-![Dashboard Overview](Images/Dark_mode.PNG)  
+![Dashboard Overview](Images/Light_mode.PNG)  
 
 ## Project Structure
 
