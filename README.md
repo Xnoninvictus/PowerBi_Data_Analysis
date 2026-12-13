@@ -1,8 +1,8 @@
 # Data Analytics Portfolio — Power BI Dashboards
 
-A collection of end-to-end data analytics projects that transform raw, publicly available datasets into interactive Power BI dashboards. Each project follows the same structure and conventions — a documented data pipeline, a cleaned dataset, a set of `.pbix` report files, and its own project-level `Readme.md` — so the repository can grow incrementally as new analyses are added.
+A collection of end-to-end data analytics projects that transform raw, publicly available datasets into interactive Power BI dashboards. Each project follows the same structure and conventions, a documented data pipeline, a cleaned dataset and a set of `.pbix` report files.
 
-Each folder is self-contained: it holds its own data, scripts (where applicable), images, report files, and documentation. This top-level README serves as the index and entry point for the collection.
+Each folder is self-contained: it holds its own data, scripts (where applicable), images, report files, and documentation. 
 
 ---
 
